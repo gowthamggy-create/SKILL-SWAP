@@ -1,0 +1,17 @@
+/* Minimal base styles. The bulk of the wireframe styling lives in styles.css. */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #ededed;
+  color: #1a1a1a;
+}
+
+* {
+  box-sizing: border-box;
+}
